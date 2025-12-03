@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chatbot RH - Hackathon</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+  <h1>Chatbot RH - Azure Hackathon</h1>
+
+  <!-- Écran d'accueil -->
+  <div class="welcome-screen" id="welcomeScreen">
+    <label for="usernameInput">Entrez votre nom :</label>
+    <input type="text" id="usernameInput" placeholder="ex : Sophie Martin" />
+    <button onclick="startChat()">Commencer</button>
+  </div>
+
+  <!-- Chatbot caché au départ -->
+  <div class="chat-container" id="chatContainer" style="display: none;">
+    <div id="conversation" class="conversation"></div>
+
+    <div style="display: flex; flex-direction: column; gap: 0.3rem;">
+  <label for="question" style="margin-bottom: 0;">Votre question RH :</label>
+  <textarea id="question" rows="2" placeholder="ex : Combien de jours de congés j'ai pris cette année" style="resize: none;"></textarea>
+  <button id="sendBtn">Envoyer</button>
+</div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
