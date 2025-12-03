@@ -35,6 +35,7 @@ The chatbot features a strict Privacy & Security layer:
 
 ### 1. Clone the repository
 git clone https://github.com/Adelllllllll/Azure-HR-Chatbot
+
 cd Azure-HR-Chatbot
 
 ### 2. Create a virtual environment
